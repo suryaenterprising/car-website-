@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DriveLink | Connect Owners, Drivers & Renters</title>
+    <meta
+      name="description"
+      content="DriveLink helps car owners find trusted drivers, drivers find opportunities, and renters quickly book cars."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home">DriveLink</a>
+      <button class="menu-button" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <nav class="site-nav" aria-label="Main Navigation">
+        <a href="#how-it-works">How it works</a>
+        <a href="#audiences">For you</a>
+        <a href="#features">Features</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="#signup" class="btn btn-primary desktop-only">Join now</a>
+    </header>
+
+    <main id="home">
+      <section class="hero section">
+        <div class="hero-copy">
+          <p class="eyebrow">Safe • Fast • Community Powered</p>
+          <h1>One platform for car owners, drivers, and renters.</h1>
+          <p>
+            Build trust and opportunities in one place. Car owners can post driving jobs, drivers can find
+            flexible work, and renters can discover verified cars near them.
+          </p>
+          <div class="hero-actions" id="signup">
+            <a href="#contact" class="btn btn-primary">Start free</a>
+            <a href="#how-it-works" class="btn btn-secondary">See how it works</a>
+          </div>
+          <ul class="hero-points">
+            <li>Profile verification</li>
+            <li>Ratings & reviews</li>
+            <li>Secure chat and booking</li>
+          </ul>
+        </div>
+        <div class="hero-card" aria-label="Role selection preview">
+          <h2>How would you like to use DriveLink?</h2>
+          <div class="role-grid">
+            <article>
+              <h3>Car Owner</h3>
+              <p>Post driver opportunities, manage requests, and rent out your car safely.</p>
+            </article>
+            <article>
+              <h3>Driver</h3>
+              <p>Create a trusted profile and match with owners looking for part-time or full-time drivers.</p>
+            </article>
+            <article>
+              <h3>Renter</h3>
+              <p>Search available cars by date, location, and price with transparent reviews.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="how-it-works" class="section">
+        <h2>How it works in 3 simple steps</h2>
+        <div class="steps-grid">
+          <article>
+            <span>1</span>
+            <h3>Create your account</h3>
+            <p>Select your role and complete profile verification.</p>
+          </article>
+          <article>
+            <span>2</span>
+            <h3>Find your match</h3>
+            <p>Owners, drivers, and renters connect through smart filters and recommendations.</p>
+          </article>
+          <article>
+            <span>3</span>
+            <h3>Book & collaborate</h3>
+            <p>Use secure messaging, booking, and payments to work together confidently.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="audiences" class="section audience">
+        <h2>Built for everyone in the mobility ecosystem</h2>
+        <div class="audience-grid">
+          <article>
+            <h3>For car owners</h3>
+            <ul>
+              <li>Post driving vacancies quickly</li>
+              <li>View applicant ratings and experience</li>
+              <li>Track bookings and earnings in one dashboard</li>
+            </ul>
+          </article>
+          <article>
+            <h3>For drivers</h3>
+            <ul>
+              <li>Apply to local driver opportunities</li>
+              <li>Showcase licenses and driving records</li>
+              <li>Build reputation through reviews</li>
+            </ul>
+          </article>
+          <article>
+            <h3>For renters</h3>
+            <ul>
+              <li>Compare cars by location and budget</li>
+              <li>Book verified vehicles with clear terms</li>
+              <li>Get support and trip reminders in-app</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="features" class="section features">
+        <h2>Features that attract and keep users</h2>
+        <div class="feature-grid">
+          <article><h3>Trust & Safety</h3><p>ID checks, license verification, and transparent ratings.</p></article>
+          <article><h3>Fast Matching</h3><p>Role-based search to instantly find suitable people and vehicles.</p></article>
+          <article><h3>Mobile-first UX</h3><p>Designed for drivers on the go and owners managing requests anytime.</p></article>
+          <article><h3>Business Insights</h3><p>Simple analytics on bookings, response rates, and top-performing listings.</p></article>
+        </div>
+      </section>
+
+      <section class="section cta" id="contact">
+        <h2>Ready to launch your community?</h2>
+        <p>
+          Start with this website concept, then grow into a full app with login, map search, bookings, and payments.
+        </p>
+        <form class="contact-form" action="#" method="post">
+          <label>
+            Your name
+            <input type="text" name="name" placeholder="Enter your name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" placeholder="Enter your email" required />
+          </label>
+          <label>
+            I am joining as
+            <select name="role" required>
+              <option value="">Select one</option>
+              <option>Car Owner</option>
+              <option>Driver</option>
+              <option>Renter</option>
+            </select>
+          </label>
+          <button class="btn btn-primary" type="submit">Get early access</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> DriveLink. Connecting owners, drivers, and renters.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
